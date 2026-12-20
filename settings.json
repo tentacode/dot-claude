@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(pnpm lint *)",
+      "Bash(make prettier *)"
+    ],
+    "deny": [
+      "Edit(~/.claude/CLAUDE.md)",
+      "Edit(~/Workspace/dot-claude/CLAUDE.md)"
+    ]
+  },
+  "model": "opus",
+  "enabledPlugins": {
+    "figma@claude-plugins-official": true
+  },
+  "language": "French",
+  "effortLevel": "medium",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "medium"
+    }
+  },
+  "awaySummaryEnabled": false,
+  "tui": "fullscreen",
+  "theme": "dark",
+  "editorMode": "normal",
+  "preferredNotifChannel": "auto",
+  "autoCompactEnabled": true,
+  "agentPushNotifEnabled": true
+}
