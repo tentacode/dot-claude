@@ -10,7 +10,7 @@ Tout en français, sauf si le `CLAUDE.md` du projet dit autrement.
 
 ## 1. Trouver la spec
 
-`specs/$0_*.md` (essayer aussi `0$0` si un seul chiffre). Sans numéro : le prendre en tête du nom de la branche git, sinon demander. Ne pas deviner.
+`specs/$0_*.md` (essayer aussi `0$0` si un seul chiffre), ou `specs-claude/`. Sans numéro : le prendre en tête du nom de la branche git, sinon demander. Ne pas deviner.
 
 ## 2. Relire
 
